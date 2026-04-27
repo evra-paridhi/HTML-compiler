@@ -24,13 +24,11 @@ h1{
 }
 #main{
     background-image:repeating-radial-gradient(
-        rgb(242, 211, 252),
-        rgb(244, 245, 206),
-        rgb(242, 193, 247),
-        rgb(244, 245, 206),
-        rgb(237, 199, 248),
-        rgb(244, 245, 206),
-        rgb(242, 193, 247)
+        rgb(235, 243, 248),
+       rgb(198, 223, 240),
+       rgb(202, 227, 243),
+       rgb(177, 219, 247),
+       rgb(30, 112, 167)
     );
     padding: 15px;
     border-radius:15px;
